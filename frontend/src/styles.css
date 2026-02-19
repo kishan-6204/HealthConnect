@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; }
+.app-shell { max-width: 1200px; margin: 0 auto; padding: 12px; }
+header { display: flex; align-items: center; justify-content: space-between; }
+nav { display: flex; gap: 12px; }
+.hospitals-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin: 8px 0; }
+.card.selected { border-color: #0d6efd; }
+.form { display: flex; flex-direction: column; gap: 8px; max-width: 360px; background: white; padding: 12px; border-radius: 8px; margin: 12px 0; }
+.error { color: #d00; }
